@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: freight-tracking
+  title: freight-tracking
+  description: Freight tracking and status events
+  annotations:
+    contract-first-idp.github.io/scm-provider: github
+    contract-first-idp.github.io/scm-host: github.com
+    contract-first-idp.github.io/domain-org: contract-first-kafka
+    contract-first-idp.github.io/domain-repo: workshop-logistics-domain
+    contract-first-idp.github.io/repository-name: freight-tracking-system
+spec:
+  owner: group:default/domain-maintainers
+  domain: domain:default/workshop-logistics
+  groupId: io.github.contractfirstkafka.workshop.freighttracking
