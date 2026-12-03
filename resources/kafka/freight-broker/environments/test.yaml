@@ -1,0 +1,4 @@
+profile: kafka
+resourceName: freight-broker
+storage:
+  size: 5Gi
